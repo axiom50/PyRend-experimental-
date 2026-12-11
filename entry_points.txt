@@ -1,0 +1,3 @@
+[console_scripts]
+pyforge-demo = examples.demo:main
+pyforge-editor = pyforge.editor:main

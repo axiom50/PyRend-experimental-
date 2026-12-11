@@ -1,0 +1,7 @@
+pygame-ce>=2.5
+numpy>=2.0
+psutil>=5.9
+moderngl>=5.10
+
+[dev]
+pytest>=8
